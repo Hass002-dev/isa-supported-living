@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISA SUPPORTED LIVING - Home</title>
+    <style>
+        html {
+    scroll-behavior: smooth;
+}
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            width: 100%;
+        }
+
+        .brand {
+            background-color: #004080;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+
+        }
+
+        .brand h1 {
+            margin-bottom: 10px;
+        }
+
+        .brand nav ul {
+            list-style-type: none;
+
+        }
+
+        .brand nav ul li {
+            display: inline-block;
+            margin-right: 15px;
+        }
+
+        .brand nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+         .brand nav ul li a:hover {
+            background-color: #003366;
+            padding: 5px 10px;
+            border-radius: 5px;
+
+        }
+
+        .hero-section {
+    background-color: #e0e0e0;
+    padding: 40px 20px;
+    text-align: center;
+    /* THE FIX: We added a dark gradient over the image */
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+        url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=80");
+        
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    overflow: hidden;
+    opacity: 0.9; /* Slightly reduces the opacity of the entire hero section for a more cohesive look */
+}
+
+        
+        body > div:nth-child(2) > div.hero-section > p {
+            color: #fff;
+            background-color: rgba(0, 0, 0, 0.5); /* Add a semi-transparent background for better readability */
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 5px;
+
+        }
+        body > div:nth-child(2) > div.hero-section > button {
+            background-color: #004080;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            padding: 10px 20px;
+            font-size: 1.2em;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+
+        .hero-section h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+
+        .hero-section p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+            color: #fff;
+        }
+
+        .hero-section button {
+            background-color: #004080;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1em;
+            cursor: pointer;
+        }
+        .hero-section button:hover {
+            background-color: white;
+            color: #004080;
+
+        }
+        .hero-section button:active {
+            background-color: #003366;
+            color: #fff;
+        }
+
+        .intro-section, .cards, .home, .why-us, .reviews, .referal-form {
+            padding: 20px;
+        }
+
+        h2 {
+            color: #004080;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            color: #004080;
+            margin-bottom: 10px;
+        }
+        .intro-section p {
+            margin-bottom: 20px;
+            color: #333;
+            font-size: 1.1em;
+            text-align: center;
+        }
+        .intro-section h2 {
+            font-size: 1.8em;
+            color: #004080;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        body > div:nth-child(2) > h2:nth-child(3) {
+            text-align: center;
+            color: #004080;
+            
+
+        }
+        .cards {
+            display: grid;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+             gap: 10px;
+               padding: 10px;
+               margin: 20px auto;
+               max-width: 1200px;
+               margin: 20px auto;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+            
+        .card {
+    background-color: white;
+      color: black;
+      padding: 20px;
+      width: 95%;
+      margin: 20px auto;
+      border-radius: 15px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow:  0 4px 6px rgba(0,0,0,0.1);
+      border: 3px solid #004080;
+      transition: all 0.3s ease; /* Makes the animation smooth instead of instant */
+  cursor: pointer; 
+    }
+        .card:hover {
+            
+            box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+             transform: translateY(-10px); /* Lifts the card exactly 10 pixels UP */
+  
+        }
+        .cards:active {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+        .cards .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+.card p{
+    font-size: 1.1em;
+    color: #333;
+    margin-top: 15px;
+}
+        .home img {
+            width: 100%;
+            max-width: 600px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 15px;
+             box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .home p {
+            text-align: center;
+            color: #333;
+            font-size: 1.1em;
+        }
+         .home h3 {
+            text-align: center;
+            color: #004080;
+        }
+        .home {
+            padding: 20px;
+            width: 95%;
+            margin: 20px auto;
+            background-color: #fff;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+        }
+        .carousel-container {
+      position: relative; /* Acts as the frame for our pictures */
+      width: 90%;
+      max-width: 800px;
+      height: 400px; /* Forces all images to be the exact same height */
+      margin: 0 auto;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .carousel-slide {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0; /* Hidden by default */
+      transition: opacity 1s ease-in-out; /* Smooth fade effect */
+    }
+
+    /* The magic sticker! When JS adds this, the opacity becomes 1 (visible) */
+    .carousel-slide.active {
+      opacity: 1; 
+      z-index: 1;
+    }
+
+    .carousel-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+body > div:nth-child(2) > h2:nth-child(5){
+    text-align: center;
+    color: #004080;
+}
+body > div:nth-child(2) > div.reviews > h3{
+    text-align: center;
+    color: #004080;
+    background-color: #f0f0f0;
+    border-radius: 15px;
+    padding: 10px;
+}
+        .why-us {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+body > div:nth-child(2) > h2:nth-child(7){
+    text-align: center;
+    color: #004080;
+}
+        .reviews {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            flex-wrap: wrap;
+            flex: 1;
+            width: 95%;
+            margin: 20px auto;
+            background-color: #fff;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            font-size: 1.1em;
+            padding: 20px;
+            font-style: italic;
+        }
+
+        .referal-form form {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        .referal-form h3 {
+            text-align: center;
+            color: #004080;
+            margin-bottom: 20px;
+        }
+         .referal-form {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            width: 95%;
+            margin: 20px auto;
+        }   
+
+        .referal-form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .referal-form input, .referal-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .referal-form button {
+            background-color: #004080;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1em;
+            cursor: pointer;
+
+            text-align: center;
+        }
+        body > div:nth-child(2) > div.referal-form > form > button{
+            display: block;
+            margin: 0 auto;
+            border-radius: 5px;
+
+        }
+body > div:nth-child(2) > div.referal-form > form > button:hover {
+    background-color:cornflowerblue;
+    color: #004080;
+}
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+footer a {
+    color: #fff;
+    text-decoration: underline;
+}
+footer a:hover {    color: #004080; 
+    text-decoration: none;}
+
+    @media (max-width: 768px) {
+        .cards, .why-us {
+            grid-template-columns: 1fr;
+        }
+        nav ul {
+            text-align: center;
+        }
+        nav ul li {
+            display: block;
+            margin: 10px 0;
+        }
+        .hero-section h2 {
+            font-size: 1.6em;
+        }
+        .hero-section p {
+            font-size: 1em;
+        }
+        .home, .reviews, .referal-form {
+            width: 95%;
+        }
+        .carousel-container {
+            height: 250px;
+        }
+    }
+    @media (min-width: 769px) {
+        .carousel-container {
+            max-width: 1100px;
+            height: 520px;
+        }
+    }
+    body > div:nth-child(2) > h2:nth-child(6){
+    text-align: center;
+    color: #004080;
+    margin-top: 40px;
+    margin-bottom: -15px;
+}
+
+body > div:nth-child(2) > div.home > h2{
+    text-align: center;
+    color: #004080;
+    
+}
+    </style>
+</head>
+<body>
+    <div class="brand">
+        <h1>ISA SUPPORTED LIVING</h1>
+        <nav>
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./index.html#services">Services</a></li>
+                <li><a href="./contactus.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div>
+        <div class="hero-section">
+            <h2>Your Life, Your Way. Supported Everyday.</h2>
+            <p>Specialist supported living in London dedicated to empowering adults with Autism, Learning Disabilities, and Complex Needs. We provide a safe, nurturing environment where individuals can truly thrive, develop their independence, and live fulfilling lives within their local community.</p>
+           <a href="#referrals">
+        <button>Make a Referral</button>
+    </a>
+        </div>
+        
+        <div class="intro-section">
+            <h2>Building Bridges to True Independence.</h2>
+            <p>At Isa Supported Living, we firmly believe that a diagnosis should never define a person’s potential or limit their life choices. We are a highly dedicated team of health and social care professionals committed to providing exceptional, person-centered supported living accommodations across London. Our core mission is to create a nurturing space where every individual is treated with the utmost dignity, respect, and compassion.</p>
+        </div>
+        
+        <h2>Our Core Supported Living Services</h2>
+        
+        <div class="cards" id="services">
+            <div class="card">
+                <h3>Autism & Learning Disability Support</h3>
+                <img src="https://images.unsplash.com/photo-1581056771107-24ca5f033842?auto=format&fit=crop&w=800&q=80" alt="Autism Support" loading="lazy">
+                <p>We provide highly structured daily routines and meticulously designed sensory-friendly environments that significantly reduce anxiety and sensory overload. Our highly trained staff work collaboratively with each individual to develop personalized communication strategies and promote daily living skills, ensuring they feel secure, understood, and capable of achieving their personal goals.</p>
+            </div>
+            
+            <div class="card">
+                <h3>PBS & Complex Behaviour Support</h3>
+                <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=80" alt="Behaviour Support" loading="lazy">
+                <p>We implement proactive, evidence-based Positive Behaviour Support (PBS) strategies to safely and compassionately manage challenging behaviours. Rather than focusing on restriction, our specialized team focuses on understanding the root causes of distress, teaching emotional regulation, and drastically improving the individual's overall quality of life and community integration.</p>
+            </div>
+            
+            <div class="card">
+                <h3>Transitional Support Services</h3>
+                <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=80" alt="Transitional Support" loading="lazy">
+                <p>Stepping into adulthood or moving away from home can be incredibly daunting. We specialize in helping young adults transition safely and smoothly from residential schools, hospitals, or family homes into their own supported accommodation. We provide step-by-step guidance on independent living, tenancy management, and building healthy social networks.</p>
+            </div>
+        </div>
+
+<div class="home">
+      <h2 class="section-title">A place to truly call Home</h2>
+      <p style="max-width: 700px; margin: 0 auto 30px auto; color: #555;">Take a look inside our modern, safe, and fully adapted living environments designed specifically for comfort and peace of mind.</p>
+      
+      <div class="carousel-container">
+          <!-- Slide 1 (Active by default) -->
+          <div class="carousel-slide active">
+              <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1000" alt="Modern Living Room">
+          </div>
+          <!-- Slide 2 -->
+          <div class="carousel-slide">
+              <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=80" alt="Clean Kitchen" loading="lazy">
+          </div>
+          <!-- Slide 3 -->
+          <div class="carousel-slide">
+              <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=1000" alt="Calm Bedroom" loading="lazy">
+          </div>
+          <!-- Slide 4 -->
+          <div class="carousel-slide">
+              <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=1000" alt="Peaceful Garden" loading="lazy">
+          </div>
+      </div>
+  </div>
+
+        <h2>Why Families and Professionals Choose Us</h2>
+        <div class="why-us">
+            <div class="card">
+                <h3>Expert, CQC-Regulated Leadership</h3>
+                <p>Our service is proudly led by Isa, a CQC Registered Manager with over 8 years of intensive frontline experience in complex care. Her hands-on leadership style ensures that our homes maintain the highest standards of safety, compliance, and clinical excellence, giving families complete peace of mind.</p>
+            </div>
+            
+            <div class="card">
+                <h3>Truly Bespoke Care Plans</h3>
+                <p>We fundamentally understand that "one size fits nobody" in social care. Every single resident receives a thoroughly comprehensive, bespoke support plan that is continuously reviewed and adapted. We focus on the individual's unique strengths, preferences, and long-term aspirations</p>
+            </div>
+            
+            <div class="card">
+                <h3>Prime London Locations</h3>
+                <p>Strategically located in the heart of London, our supported living homes offer exceptional transport links and immediate access to vibrant community hubs. This prime positioning allows our residents to easily engage in local events, seek employment, and actively participate in the wider community.</p>
+            </div>
+        </div> 
+
+        <div class="reviews">
+            <h3>What Families & Professionals Say</h3>
+            <div class="card">
+                <p>"The dedicated staff at ISA have completely transformed my son's life. Before moving here, he struggled with severe anxiety and change. Now, he is more independent, confident, and genuinely happy than we have ever seen him. The communication from the management team is exceptional."<br>
+                <strong>Reviewer: - Sarah T., Parent</strong></p>
+            </div>
+            
+            <div class="card">
+                <p>"As a social worker, I have referred several clients to ISA Supported Living and have always been impressed by their professionalism, responsiveness, and the quality of care provided. They truly go above and beyond to meet the needs of each individual."<br>
+                <strong>Reviewer: - Mark L., Social Worker</strong></p>
+            </div>
+        </div>
+
+
+        <div class="referal-form" id="referrals">
+    <h3>Make a Referral</h3>
+    
+    <div id="successMessage" style="display: none; background-color: #d4edda; color: #155724; padding: 15px; border-radius: 5px; margin-bottom: 15px; border: 1px solid #c3e6cb;">
+        <strong>Thank you!</strong> Your referral has been successfully received. Our team will contact you within 24 hours.
+    </div>
+
+    <form id="referralForm" action="/submit-referral" method="POST">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Your Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Your Phone Number:</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="details">Referral Details:</label>
+        <textarea id="details" name="details" rows="4" required></textarea>
+
+        <button type="submit" id="submitBtn">Submit Referral</button>
+    </form>
+</div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 ISA Supported Living. All rights reserved.</p>
+        <a href="./index.html">Home</a> |
+        <a href="./about.html">About</a> |
+        <a href="#services">Services</a> |
+        <a href="./contactus.html">Contact</a> |
+        <a href="./policy.html">Privacy Policy</a>
+    </footer>
+    <script>
+      // 1. DOM Detective: Grab ALL the slides (This creates an Array!)
+      var slides = document.querySelectorAll(".carousel-slide");
+      
+      // 2. Memory Box: Keep track of which slide we are currently looking at
+      var currentIndex = 0;
+
+      // 3. The Factory Machine: A function to switch to the next image
+      function showNextSlide() {
+          // Peel the "active" sticker off the current slide so it fades out
+          slides[currentIndex].classList.remove("active");
+          
+          // Take one step forward (Add 1 to our index)
+          currentIndex++;
+          
+          // If we run out of slides, reset the index back to 0 (Loop back to start)
+          if (currentIndex >= slides.length) {
+              currentIndex = 0;
+          }
+          
+          // Slap the "active" sticker onto the NEW slide so it fades in!
+          slides[currentIndex].classList.add("active");
+      }
+
+      // 4. The Timer: Tell the browser to run our function every 2500 milliseconds (2.5 seconds)
+      setInterval(showNextSlide, 2500);
+
+      const form = document.getElementById("referralForm");
+  const submitBtn = document.getElementById("submitBtn");
+  const successMessage = document.getElementById("successMessage");
+
+  // 2. THE TRIGGER
+  form.addEventListener("submit", function(event) {
+      
+    
+      event.preventDefault();
+
+      // STEP B: Change the button text to "Sending..."
+      submitBtn.innerText = "Sending...";
+      
+      
+      submitBtn.disabled = true;
+
+      // STEP C: The Timer (Wait 2 seconds)
+      setTimeout(function() {
+          
+          
+          form.style.display = "none";
+          
+          
+          successMessage.style.display = "block";
+          
+      }, 2000); 
+
+  });
+  </script>
+</body>
+</html>

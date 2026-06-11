@@ -1,0 +1,342 @@
+ 
+ html {
+    scroll-behavior: smooth;
+}
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            width: 100%;
+        }
+
+        .brand {
+            background-color: #004080;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+
+        }
+
+        .brand h1 {
+            margin-bottom: 10px;
+        }
+
+        .brand nav ul {
+            list-style-type: none;
+
+        }
+
+        .brand nav ul li {
+            display: inline-block;
+            margin-right: 15px;
+        }
+
+        .brand nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+         .brand nav ul li a:hover {
+            background-color: #003366;
+            padding: 5px 10px;
+            border-radius: 5px;
+
+        }
+
+        .hero-section {
+    background-color: #e0e0e0;
+    padding: 40px 20px;
+    text-align: center;
+    /* THE FIX: We added a dark gradient over the image */
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+        url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=80");
+        
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    overflow: hidden;
+    opacity: 0.9; /* Slightly reduces the opacity of the entire hero section for a more cohesive look */
+}
+
+        
+        body > div:nth-child(2) > div.hero-section > p {
+            color: #fff;
+            background-color: rgba(0, 0, 0, 0.5); /* Add a semi-transparent background for better readability */
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 5px;
+
+        }
+        body > div:nth-child(2) > div.hero-section > button {
+            background-color: #004080;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            padding: 10px 20px;
+            font-size: 1.2em;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+
+        .hero-section h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+
+        .hero-section p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+            color: #fff;
+        }
+
+        .hero-section button {
+            background-color: #004080;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1em;
+            cursor: pointer;
+        }
+        .hero-section button:hover {
+            background-color: white;
+            color: #004080;
+
+        }
+        .hero-section button:active {
+            background-color: #003366;
+            color: #fff;
+        }
+
+        .intro-section, .cards, .home, .why-us, .reviews, .referal-form {
+            padding: 20px;
+        }
+
+        h2 {
+            color: #004080;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            color: #004080;
+            margin-bottom: 10px;
+        }
+        .intro-section p {
+            margin-bottom: 20px;
+            color: #333;
+            font-size: 1.1em;
+            text-align: center;
+        }
+        .intro-section h2 {
+            font-size: 1.8em;
+            color: #004080;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        body > div:nth-child(2) > h2:nth-child(3) {
+            text-align: center;
+            color: #004080;
+            
+
+        }
+        .cards {
+            display: grid;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+             gap: 10px;
+               padding: 10px;
+               margin: 20px auto;
+               max-width: 1200px;
+               margin: 20px auto;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+            
+        .card {
+    background-color: white;
+      color: black;
+      padding: 30px;
+      width: 100%;
+      border-radius: 15px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow:  0 4px 6px rgba(0,0,0,0.1);
+      border: 3px solid #004080;
+      transition: all 0.3s ease; /* Makes the animation smooth instead of instant */
+  cursor: pointer; 
+    }
+        .card:hover {
+            
+            box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+             transform: translateY(-10px); /* Lifts the card exactly 10 pixels UP */
+  
+        }
+        .cards:active {
+  transform: translateY(-2px); /* Pushes the card back down into the page when clicked */
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1); /* Shrinks the shadow back to normal */
+}
+
+        .home img {
+            width: 100%;
+            max-width: 600px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 15px;
+        }
+        .home p {
+            text-align: center;
+            color: #333;
+            font-size: 1.1em;
+        }
+         .home h3 {
+            text-align: center;
+            color: #004080;
+        }
+        .home {
+            padding: 20px;
+            width: 80%;
+            margin: 20px auto;
+            background-color: #fff;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+        }
+body > div:nth-child(2) > h2:nth-child(5){
+    text-align: center;
+    color: #004080;
+}
+body > div:nth-child(2) > div.reviews > h3{
+    text-align: center;
+    color: #004080;
+    background-color: #f0f0f0;
+    border-radius: 15px;
+    padding: 10px;
+}
+        .why-us {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+body > div:nth-child(2) > h2:nth-child(7){
+    text-align: center;
+    color: #004080;
+}
+        .reviews {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            flex-wrap: wrap;
+            flex: 1;
+            width: 80%;
+            margin: 20px auto;
+            background-color: #fff;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            font-size: 1.1em;
+            padding: 20px;
+            font-style: italic;
+        }
+
+        .referal-form form {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        .referal-form h3 {
+            text-align: center;
+            color: #004080;
+            margin-bottom: 20px;
+        }
+         .referal-form {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            width: 80%;
+            margin: 20px auto;
+        }   
+
+        .referal-form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .referal-form input, .referal-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .referal-form button {
+            background-color: #004080;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1em;
+            cursor: pointer;
+
+            text-align: center;
+        }
+        body > div:nth-child(2) > div.referal-form > form > button{
+            display: block;
+            margin: 0 auto;
+            border-radius: 5px;
+
+        }
+body > div:nth-child(2) > div.referal-form > form > button:hover {
+    background-color:cornflowerblue;
+    color: #004080;
+}
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+footer a {
+    color: #fff;
+    text-decoration: underline;
+}
+footer a:hover {    color: #004080; 
+    text-decoration: none;}
+
+    @media (max-width: 768px) {
+        .cards, .why-us {
+            grid-template-columns: 1fr;
+        }
+        nav ul {
+            text-align: center;
+        }
+        nav ul li {
+            display: block;
+            margin: 10px 0;
+        }
+        .hero-section h2 {
+            font-size: 1.6em;
+        }
+        .hero-section p {
+            font-size: 1em;
+        }
+        .home, .reviews, .referal-form {
+            width: 95%;
+        }
+        .carousel-container {
+            height: 250px;
+        }
+    }
+   
